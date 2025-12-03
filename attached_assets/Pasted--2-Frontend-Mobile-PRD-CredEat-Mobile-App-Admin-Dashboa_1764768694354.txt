@@ -1,0 +1,179 @@
+🟦 2. Frontend + Mobile PRD — CredEat Mobile App & Admin Dashboard
+🎨 Frontend PRD (Next.js Admin Dashboard)
+📌 Project Name: CredEat Admin Web
+📌 Tech Stack
+
+Next.js (App Router)
+
+TailwindCSS + ShadCN
+
+React Query
+
+Recharts
+
+Axios
+
+🔥 Admin Features
+1. Authentication
+
+Admin login
+
+Protected routes
+
+JWT stored in httpOnly cookies
+
+2. Dashboard Overview
+
+Total orders today
+
+Active complaints
+
+Expiring credits
+
+Mess performance graph
+
+3. Mess Management
+
+View messes
+
+View menu
+
+Update stock
+
+View expected serving count
+
+View order stats
+
+4. Complaints Panel
+
+List complaints
+
+Filter by status
+
+Update status
+
+View complaint details
+
+5. Credits & Wallet Insights
+
+Total credits
+
+Expiring soon
+
+Credit usage graph
+
+Top-up analytics
+
+6. Impact Report
+
+Total orders
+
+Peak times
+
+Revenue estimation
+
+Complaints reduction metrics
+
+📁 Admin Dashboard Folder Structure
+app/
+  layout.tsx
+  globals.css
+  dashboard/
+    page.tsx
+  complaints/
+    page.tsx
+  menu/
+    [mess_id]/
+      page.tsx
+  analytics/
+    page.tsx
+
+components/
+  sidebar/
+  charts/
+  cards/
+  ui/
+
+lib/
+  axios.ts
+  utils.ts
+
+📱 Mobile App PRD (Expo + React Native)
+Tech Stack
+
+Expo
+
+React Navigation
+
+Nativewind
+
+React Query
+
+Axios
+
+Reanimated
+
+Zustand (optional)
+
+📦 Mobile Features
+1. Auth
+
+OTP signup/login
+
+Auto login with refresh tokens
+
+Profile setup
+
+2. View Mess Menu
+
+List items by mess
+
+Add items to cart
+
+Real-time stock updates
+
+3. Wallet
+
+View balance
+
+View transactions
+
+Top up wallet (deep link to payment page)
+
+4. Orders
+
+Place order
+
+View past orders
+
+Track order status real-time (WebSockets)
+
+5. Notifications
+
+Real-time order status changes
+
+Low wallet alerts
+
+Mess announcements
+
+6. Complaints
+
+Raise a complaint
+
+Track status
+
+Optional: chat with mess admin
+
+🎯 If you want, I can also generate:
+✅ Prisma schema
+✅ Fully structured folder tree
+✅ All API routes documented
+✅ Entire backend regenerated ready-to-run
+✅ Entire admin frontend regenerated
+✅ Entire mobile app regenerated
+(All matching exactly the PRD)
+
+Just tell me:
+“Regenerate complete backend” or “Regenerate admin/mobile”.
+
+ChatGPT can make mistakes. Check important info. See Cookie Preferences.

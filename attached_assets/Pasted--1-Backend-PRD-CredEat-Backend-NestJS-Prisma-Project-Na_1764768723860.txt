@@ -1,0 +1,190 @@
+🟥 1. Backend PRD — CredEat Backend (NestJS + Prisma)
+📌 Project Name: CredEat Backend
+📌 Tech Stack:
+
+Node.js / NestJS
+
+Prisma ORM
+
+PostgreSQL
+
+JWT Auth
+
+WebSockets (Notifications)
+
+Modular Monolith architecture
+
+✅ High-Level Responsibilities
+
+The backend must provide:
+
+1. Authentication
+
+OTP signup & login
+
+JWT-based session management
+
+Student + Admin roles
+
+2. Menu Management
+
+Each mess has menu items
+
+Students can view items
+
+Mess admins can update stock
+
+Items include: name, price, stock, category, dietary tags
+
+3. Wallet System
+
+Stores student balance
+
+Tracks credit, debit, expiry credits
+
+Tracks transactions & wallet history
+
+Wallet top-ups handled via payments module
+
+4. Orders
+
+Student places order for items
+
+Check stock before confirming
+
+Deduct wallet balance
+
+Generate order ID
+
+Mess admin can update status:
+
+PENDING
+
+ACCEPTED
+
+PREPARING
+
+READY
+
+COMPLETED
+
+CANCELLED
+
+5. Payments
+
+Integrate with payment gateway
+
+Webhook to confirm top-ups
+
+Create wallet credit transaction on success
+
+6. Complaints Module
+
+Students submit complaints
+
+Admin resolves complaints
+
+Tracks status: OPEN → IN_PROGRESS → RESOLVED
+
+7. Notifications (WebSockets)
+
+Real-time order status updates
+
+Real-time mess announcements
+
+Real-time low wallet alerts
+
+8. Admin Dashboard APIs
+
+Expected serving count per mess
+
+Impact report (total orders, complaints, avg serving time)
+
+Wallet analysis
+
+📁 Backend Folder Structure
+src/
+  auth/
+  menu/
+  wallet/
+  orders/
+  payments/
+  complaints/
+  admin/
+  notifications/
+  prisma/
+  app.module.ts
+  main.ts
+
+prisma/
+  schema.prisma
+
+.env
+package.json
+tsconfig.json
+nest-cli.json
+
+📦 Main Backend Modules
+1. AuthModule
+
+OTP generation (dummy for dev)
+
+Signup/Login
+
+JWT guard, Admin guard
+
+2. MenuModule
+
+GET menu for mess
+
+UPDATE stock for items
+
+CRUD for items (admin only)
+
+3. WalletModule
+
+GET wallet
+
+GET transactions
+
+Internal methods: credit, debit, expire credits
+
+4. OrdersModule
+
+POST create order
+
+GET order by ID
+
+PATCH update order status
+
+Uses Prisma + WalletService + MenuService
+
+5. PaymentsModule
+
+Webhook for payment verification
+
+Route: /api/v1/webhooks/payment
+
+Update wallet balance after successful payment
+
+6. ComplaintsModule
+
+POST create complaint
+
+GET all complaints
+
+PATCH update complaint status
+
+7. AdminModule
+
+Expected serving count
+
+Impact dashboard
+
+Mess insights
+
+8. NotificationsModule
+
+WebSocket gateway
+
+Events: order_status, announcement, wallet_low

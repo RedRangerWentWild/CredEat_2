@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Home, ShoppingCart, User, Clock } from "lucide-react";
+import { Home, Utensils, User, Wallet } from "lucide-react";
 
 interface MobileLayoutProps {
   children: React.ReactNode;
@@ -10,16 +10,16 @@ export default function MobileLayout({ children, showNav = true }: MobileLayoutP
   const [location] = useLocation();
 
   const navItems = [
-    { icon: Home, label: "Home", href: "/mobile/home" },
-    { icon: Clock, label: "Orders", href: "/mobile/orders" },
-    { icon: ShoppingCart, label: "Cart", href: "/mobile/cart" },
+    { icon: Home, label: "Mess", href: "/mobile/home" },
+    { icon: Utensils, label: "Canteen", href: "/mobile/canteen" },
+    { icon: Wallet, label: "Wallet", href: "/mobile/cart" },
     { icon: User, label: "Profile", href: "/mobile/profile" },
   ];
 
   return (
     <div className="min-h-screen bg-gray-100 flex justify-center">
       <div className="mobile-container w-full bg-background relative flex flex-col h-[100dvh]">
-        {/* Status Bar Mockup (Optional, adds realism) */}
+        {/* Status Bar Mockup */}
         <div className="h-1 w-full bg-primary/20" />
 
         {/* Content Area */}

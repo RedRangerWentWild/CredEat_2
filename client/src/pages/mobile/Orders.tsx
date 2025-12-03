@@ -6,9 +6,9 @@ import { format } from "date-fns";
 import { ChefHat, CheckCircle2, Clock, Package } from "lucide-react";
 
 export default function MobileOrders() {
-  const { orders } = useStore();
+  const { vendorOrders } = useStore();
   // Filter only active user orders (mocking userId check)
-  const myOrders = orders.filter(o => o.userId === 'STU-001');
+  const myOrders = vendorOrders.filter(o => o.userId === 'STU-001');
 
   const getStatusColor = (status: string) => {
     switch (status) {
@@ -33,11 +33,11 @@ export default function MobileOrders() {
   return (
     <MobileLayout>
       <div className="p-6">
-        <h1 className="text-2xl font-bold mb-6">My Orders</h1>
+        <h1 className="text-2xl font-bold font-heading mb-6">My Orders</h1>
 
         <div className="space-y-4">
           {myOrders.length === 0 ? (
-             <div className="text-center py-12 text-muted-foreground">No past orders found.</div>
+             <div className="text-center py-12 text-muted-foreground">No active orders.</div>
           ) : (
             myOrders.map((order) => (
               <Card key={order.id} className="border-none shadow-sm">
@@ -49,7 +49,7 @@ export default function MobileOrders() {
                       </div>
                       <div>
                         <p className="text-xs text-muted-foreground">{format(new Date(order.timestamp), 'PPp')}</p>
-                        <h3 className="font-bold">Mess Block A</h3>
+                        <h3 className="font-bold">Campus Cafe</h3>
                       </div>
                     </div>
                     <Badge variant="secondary" className={`gap-1 ${getStatusColor(order.status)}`}>
@@ -62,14 +62,14 @@ export default function MobileOrders() {
                     {order.items.map((item, i) => (
                       <div key={i} className="flex justify-between text-sm">
                         <span>{item.quantity}x {item.name}</span>
-                        <span className="font-medium">₹{item.price * item.quantity}</span>
+                        <span className="font-medium">{item.price * item.quantity} pts</span>
                       </div>
                     ))}
                   </div>
 
                   <div className="flex justify-between items-center pt-3 border-t">
                     <span className="text-sm font-medium text-muted-foreground">Total Paid</span>
-                    <span className="text-lg font-bold">₹{order.total}</span>
+                    <span className="text-lg font-bold">{order.total} pts</span>
                   </div>
                 </CardContent>
               </Card>

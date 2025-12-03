@@ -1,4 +1,4 @@
-import { Switch, Route, useLocation } from "wouter";
+import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -16,6 +16,7 @@ import AdminAnalytics from "@/pages/admin/Analytics";
 
 // Mobile Pages
 import MobileHome from "@/pages/mobile/Home";
+import MobileCanteen from "@/pages/mobile/Canteen";
 import MobileCart from "@/pages/mobile/Cart";
 import MobileProfile from "@/pages/mobile/Profile";
 import MobileOrders from "@/pages/mobile/Orders";
@@ -34,6 +35,7 @@ function Router() {
 
       {/* Mobile App Routes */}
       <Route path="/mobile/home" component={MobileHome} />
+      <Route path="/mobile/canteen" component={MobileCanteen} />
       <Route path="/mobile/cart" component={MobileCart} />
       <Route path="/mobile/profile" component={MobileProfile} />
       <Route path="/mobile/orders" component={MobileOrders} />

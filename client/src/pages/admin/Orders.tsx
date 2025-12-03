@@ -5,10 +5,10 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useStore } from "@/lib/store";
 import { format } from "date-fns";
-import { Check, Clock, X } from "lucide-react";
+import { Check, Clock, X, ChefHat } from "lucide-react";
 
 export default function AdminOrders() {
-  const { orders, updateOrderStatus } = useStore();
+  const { vendorOrders, updateOrderStatus } = useStore();
 
   const getStatusColor = (status: string) => {
     switch (status) {
@@ -22,13 +22,21 @@ export default function AdminOrders() {
   };
 
   const filteredOrders = (statusGroup: string) => {
-    if (statusGroup === 'active') return orders.filter(o => ['pending', 'accepted', 'preparing', 'ready'].includes(o.status));
-    if (statusGroup === 'completed') return orders.filter(o => o.status === 'completed');
-    return orders;
+    if (statusGroup === 'active') return vendorOrders.filter(o => ['pending', 'accepted', 'preparing', 'ready'].includes(o.status));
+    if (statusGroup === 'completed') return vendorOrders.filter(o => o.status === 'completed');
+    return vendorOrders;
   };
 
   return (
-    <AdminLayout title="Order Management">
+    <AdminLayout title="Vendor Order Queue">
+      <div className="mb-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg flex items-center gap-3">
+        <ChefHat className="text-yellow-600 w-6 h-6" />
+        <div>
+           <h3 className="font-bold text-yellow-800">Vendor View Mode</h3>
+           <p className="text-sm text-yellow-700">This page mimics what the "Campus Cafe" vendor would see.</p>
+        </div>
+      </div>
+
       <Tabs defaultValue="active" className="w-full">
         <TabsList className="mb-8 w-full justify-start bg-transparent border-b rounded-none h-12 p-0">
           <TabsTrigger value="active" className="data-[state=active]:border-primary data-[state=active]:text-primary border-b-2 border-transparent rounded-none px-6 h-full">Active Orders</TabsTrigger>
@@ -39,7 +47,7 @@ export default function AdminOrders() {
           <TabsContent key={tab} value={tab} className="mt-0">
             <div className="grid gap-4">
               {filteredOrders(tab).length === 0 ? (
-                <div className="text-center py-12 text-muted-foreground">No orders found.</div>
+                <div className="text-center py-12 text-muted-foreground">No orders found in queue.</div>
               ) : (
                 filteredOrders(tab).map((order) => (
                   <Card key={order.id} className="overflow-hidden">
@@ -62,7 +70,7 @@ export default function AdminOrders() {
 
                       <div className="flex items-center gap-6 ml-auto">
                          <div className="text-right mr-4">
-                            <div className="font-bold text-lg">₹{order.total}</div>
+                            <div className="font-bold text-lg">{order.total} pts</div>
                             <Badge variant="outline" className={`capitalize ${getStatusColor(order.status)}`}>
                               {order.status.replace('_', ' ')}
                             </Badge>

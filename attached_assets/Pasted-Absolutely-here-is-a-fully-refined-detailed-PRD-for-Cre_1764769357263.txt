@@ -1,0 +1,211 @@
+Absolutely — here is a **fully refined, detailed PRD** for *CredEat*, tailored for your hackathon submission, UX thinking, product strategy, and emotional brand tone.
+
+---
+
+# 📌 **Product Requirements Document (PRD)**
+
+### **Product Name:** **CredEat**
+
+### **Version:** 1.0
+
+### **Target Users:** College Students, Mess Admins, Campus Vendors
+
+### **Prepared For:** X AI Hackathon
+
+---
+
+## 1️⃣ **Executive Summary**
+
+CredEat is a campus-focused smart dining platform designed to reduce food wastage, optimize meal planning, and create a seamless, cashless campus food ecosystem. By converting skipped mess meals into **limited, controlled credits**, students enjoy flexibility and choice, mess administrators gain predictability, and vendors receive secure daily settlements.
+
+CredEat blends practicality with emotional relevance: *food feels personal — comfort, choice, and belonging*. The app embodies **trust, transparency, and ease**, making campus food feel more connected and intentional.
+
+---
+
+## 2️⃣ **Vision Statement**
+
+> “A campus ecosystem where every meal served has a purpose — reducing waste, enhancing choice, and bringing harmony between students, messes, and vendors.”
+
+---
+
+## 3️⃣ **Problem Statement**
+
+Colleges face a recurring problem: students skip pre-prepared meals without notice, causing food wastage, poor resource planning, and financial inefficiency. Students feel tied to rigid meal systems and vendors lack structured engagement with the student spending ecosystem. There is currently **no transparent platform** connecting all stakeholders through responsible and flexible meal planning.
+
+---
+
+## 4️⃣ **Goals & Objectives**
+
+| Goal Type | Description                                                                    |
+| --------- | ------------------------------------------------------------------------------ |
+| Primary   | Reduce food wastage through proactive meal decision-making.                    |
+| Primary   | Enable controlled flexibility with a meal-to-credit conversion system.         |
+| Primary   | Ensure vendors maintain healthy cashflow with guaranteed settlements.          |
+| Secondary | Create hygiene accountability across all food outlets.                         |
+| Secondary | Build a seamless digital food ecosystem replacing cash transactions on campus. |
+
+---
+
+## 5️⃣ **Scope of Product**
+
+CredEat will include student-side features, vendor-side features, and admin-level capabilities for managing credits, hygiene reports, and analytics.
+
+---
+
+## 6️⃣ **User Personas**
+
+### 👨‍🎓 Student
+
+* Wants flexibility, transparency, and a say in their food choices.
+* Emotional driver: *“My meals should match my lifestyle — not the other way around.”*
+
+### 🧑‍🍳 Vendor
+
+* Wants stable payments and predictable demand.
+* Emotional driver: *“If I serve quality food, I should be trusted and rewarded.”*
+
+### 🧑‍💼 Mess Admin
+
+* Needs real-time headcount and wastage reports.
+* Emotional driver: *“Preparation should never feel like guesswork.”*
+
+---
+
+## 7️⃣ **Core App Features**
+
+### ⭐ 1. Food Wastage Management (Foundational Feature)
+
+* Meal participation count updated in real time.
+* Dashboard for mess admins to see:
+
+  * Expected servings
+  * Meals skipped
+  * Predicted surplus/waste
+* Generates weekly **impact report**:
+  → *"Your choices saved 38 kg of food this week."*
+
+> Emotion: *Responsibility + pride.*
+
+---
+
+### ⭐ 2. Meal Management via Credit System
+
+* Users mark **Yes / No** for each meal via checkbox UI.
+* Cutoff reminders (push notifications).
+* Skipping a meal credits the student wallet with **limited-use credits**.
+
+> Credits are earned — not given upfront — solving misuse.
+
+---
+
+### ⭐ 3. Credit Management Page
+
+* Shows balance, transaction history, and expiration timers.
+* Credit rules displayed transparently:
+
+  * Credit cap
+  * Daily spend limit
+  * Expiry window
+
+> Visual identity: calm, simple, familiar — feels like tracking pocket allowance rather than a bank account.
+
+---
+
+### ⭐ 4. Menu Preview & Selection
+
+* Everyday mess menu visible for the week.
+* Option to bookmark preferred meals.
+* Color-coded emotions:
+
+  * ❤️ favorite meals
+  * ⚠️ disliked ones
+  * 🌿 healthy picks badge
+
+---
+
+### ⭐ 5. Food Complaint & Hygiene Page
+
+* Students can submit:
+
+  * Hygiene feedback
+  * Menu dissatisfaction
+  * Safety concerns (photo upload support)
+* Vendors and mess receive rating and visibility metrics over time.
+
+> Creates transparency and gamifies accountability.
+
+---
+
+### ⭐ 6. Vendor Wallet & Management View
+
+* Vendor QR code for accepting credits.
+* Earnings dashboard with:
+
+  * Daily settlement status
+  * Available withdrawal
+  * Hygiene and popularity score
+* Vendors can request withdrawal (auto or manual frequency).
+
+---
+
+## 8️⃣ **Non-Functional Requirements**
+
+| Attribute   | Requirement                                                |
+| ----------- | ---------------------------------------------------------- |
+| Performance | Real-time wallet and status updates under 2 seconds.       |
+| Usability   | Should require no app training — intuitive UI.             |
+| Security    | Encrypted wallet system and secure vendor settlements.     |
+| Scalability | Should support multiple campuses and multi-outlet vendors. |
+
+---
+
+## 9️⃣ **Design Language & UI Requirements**
+
+* **Theme:** Minimal, warm, soft neutrals with light accents.
+* **Fonts:**
+
+  * Headings: **Bold, clean, premium (e.g., SF Pro Display / Poppins Bold)**
+  * Body: **Readable, modern typeface with rounded forms.**
+* **Tone:** Calm, reassuring, and campus-personal — *not corporate*.
+* **Navigation:** Smooth, frictionless, with conversational microcopy.
+
+> The app should feel like **belonging**, not a transaction.
+
+---
+
+## 🔟 Success Metrics (KPIs)
+
+| Category      | Metric                                          |
+| ------------- | ----------------------------------------------- |
+| Impact        | % reduction in average daily food wastage       |
+| Behavior      | Meal participation rate                         |
+| Adoption      | Daily active users (DAU)                        |
+| Vendor Health | Vendor satisfaction score + revenue consistency |
+| Engagement    | % of meals skipped using pre-selection          |
+
+---
+
+## 1️⃣1️⃣ Assumptions & Validations
+
+**Initial Assumption:**
+Giving monthly credits leads to early vending-machine-style spending behavior.
+
+**Validated Change:**
+Credits only unlocked upon skipping meals and capped for responsible usage.
+
+---
+
+## 1️⃣2️⃣ Roadmap (6-Week Plan)
+
+| Week | Deliverable                           |
+| ---- | ------------------------------------- |
+| 1    | Research, persona, assumption testing |
+| 2    | Wireframes                            |
+| 3    | Prototype                             |
+| 4    | MVP with student view + vendor wallet |
+| 5    | Hygiene module + analytics            |
+| 6    | Pilot launch & feedback loop          |
+
+---
+
+---
